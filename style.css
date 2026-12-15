@@ -1,6 +1,7 @@
 body {
-    font-family: 'Inter', Arial, sans-serif;
+    font-family: 'Inter', sans-serif;
     display: flex;
+    flex-direction: column;   /* ставит элементы друг под другом */
     justify-content: center;
     align-items: center;
     min-height: 100vh;
